@@ -1,37 +1,317 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Ashley Lee — Georgia Tech business student, campus leader, and digital creator.">
-<title>Ashley Lee | Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashley Lee — Georgia Tech</title>
 <style>
-:root{--navy:#192d36;--ink:#24343b;--muted:#617277;--cream:#fcfaf4;--line:#dcded4;--accent:#af6b48;--green:#d8e4d7}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.65 system-ui,-apple-system,sans-serif}a{color:inherit}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.wrap{width:min(1120px,90%);margin:auto}
-header{border-bottom:1px solid var(--line);padding:16px 0}nav{display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:800;text-decoration:none;letter-spacing:-.05em;font-size:25px}nav div{display:flex;flex-wrap:wrap;gap:23px}nav div a{font-weight:650;font-size:13px;text-decoration:none}nav div a:hover{color:var(--accent)}
-.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:56px;align-items:center;padding:96px 0 76px}.eyebrow{text-transform:uppercase;letter-spacing:.15em;color:var(--muted);font-size:12px;font-weight:750}h1,h2,h3,p{margin:0}h1{font:normal clamp(66px,9vw,122px)/.95 Georgia,serif;letter-spacing:-.08em;margin:18px 0 25px}h1 span{color:var(--accent)}.intro{font-size:clamp(19px,2.2vw,27px);line-height:1.4;max-width:665px}.sub{color:var(--muted);margin:16px 0 30px;max-width:580px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;text-decoration:none;border-radius:5px;padding:12px 20px;background:var(--navy);color:white;font-weight:700}.btn.secondary{background:transparent;color:var(--navy);border:1px solid var(--navy)}
-.profile{position:relative;border-radius:7px;background:var(--green);min-height:330px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}.profile .monogram{font:normal clamp(90px,11vw,160px)/1 Georgia,serif;letter-spacing:-.12em;color:var(--navy);align-self:center}.profile .label{font-weight:700}.profile .bottom{border-top:1px solid #aebfb1;padding-top:18px;display:flex;justify-content:space-between;gap:10px;font-size:13px}
-section{padding:60px 0;border-top:1px solid var(--line);scroll-margin-top:20px}h2{font:normal clamp(34px,5vw,56px)/1.1 Georgia,serif;letter-spacing:-.05em;margin-bottom:26px}h3{font-size:21px;line-height:1.25}.lede{font-size:20px;max-width:800px;margin-bottom:24px}.muted{color:var(--muted)}.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.fact,.project{padding:24px;border:1px solid var(--line);border-radius:7px;background:#fffefa}.fact strong{font-size:22px;display:block;line-height:1.2;margin:8px 0}.work{display:grid;grid-template-columns:1fr 1fr;gap:0 38px}.role{padding:22px 0;border-bottom:1px solid var(--line)}.role .org{font-size:12px;letter-spacing:.09em;text-transform:uppercase;font-weight:700;color:var(--accent);margin-bottom:6px}.role p{margin-top:8px;color:var(--muted)}.projects{display:grid;grid-template-columns:1fr 1fr;gap:16px}.project{display:flex;flex-direction:column;gap:12px;min-height:208px}.project a{margin-top:auto;font-weight:700;text-underline-offset:4px}.contact{background:var(--navy);color:var(--cream);border-radius:8px;padding:36px;display:flex;justify-content:space-between;align-items:center;gap:22px}.contact h2{margin-bottom:10px}.contact a{background:#e4ecd9;color:var(--navy)}footer{padding:24px 0 44px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px}
-@media(max-width:740px){.hero{grid-template-columns:1fr;gap:28px;padding:58px 0}.profile{min-height:260px}.facts,.work,.projects{grid-template-columns:1fr}.contact{flex-direction:column;align-items:flex-start}nav div{gap:10px}nav div a{font-size:12px}section{padding:42px 0}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root {
+  --cream: #f7f3eb;
+  --cream-deep: #efe8dc;
+  --aubergine: #4a2c40;
+  --aubergine-soft: #6b4560;
+  --green: #5c6b5a;
+  --green-soft: #7a8a78;
+  --green-muted: #d8e0d6;
+  --ink: #2a2428;
+  --line: #e0d6c8;
+  --radius: 12px;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+body {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.55;
+  font-size: 1.05rem;
+}
+a { color: var(--aubergine); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: var(--green); }
+a:focus-visible {
+  outline: 2px solid var(--aubergine);
+  outline-offset: 3px;
+}
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 1.75rem 4rem; }
+header {
+  padding: 1.5rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+.logo {
+  font-family: system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  color: var(--aubergine);
+  text-decoration: none;
+}
+nav { display: flex; flex-wrap: wrap; gap: 1.35rem; }
+nav a {
+  font-family: system-ui, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--aubergine-soft);
+  text-decoration: none;
+}
+nav a:hover { color: var(--green); }
+.hero {
+  display: grid;
+  grid-template-columns: 1.4fr 0.9fr;
+  gap: 2.5rem;
+  align-items: center;
+  padding: 3.5rem 0 3rem;
+  border-bottom: 1px solid var(--line);
+}
+.hero-text h1 {
+  font-size: clamp(2.4rem, 5vw, 3.4rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: var(--aubergine);
+  margin-bottom: 0.75rem;
+}
+.hero-text .subtitle {
+  font-size: 1.15rem;
+  color: var(--green);
+  margin-bottom: 1.5rem;
+  max-width: 28ch;
+}
+.hero-text p {
+  max-width: 38ch;
+  margin-bottom: 1.75rem;
+  color: var(--ink);
+}
+.cta {
+  display: inline-block;
+  font-family: system-ui, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 0.7rem 1.35rem;
+  background: var(--aubergine);
+  color: var(--cream);
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.15s ease;
+}
+.cta:hover { background: var(--aubergine-soft); color: var(--cream); }
+.cta:focus-visible { outline-color: var(--green); }
+.monogram-panel {
+  background: var(--green-muted);
+  border-radius: var(--radius);
+  aspect-ratio: 1 / 1.05;
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: hidden;
+}
+.monogram-panel::before {
+  content: "";
+  position: absolute;
+  inset: 12%;
+  border: 1.5px solid var(--green);
+  border-radius: 50%;
+  opacity: 0.45;
+}
+.monogram-panel span {
+  font-family: system-ui, sans-serif;
+  font-size: clamp(3.5rem, 8vw, 5rem);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--green);
+  position: relative;
+}
+section { padding: 3rem 0 0; }
+section h2 {
+  font-family: system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--green);
+  margin-bottom: 1.35rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--line);
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.35rem;
+}
+.card h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--aubergine);
+  margin-bottom: 0.35rem;
+}
+.card .meta {
+  font-family: system-ui, sans-serif;
+  font-size: 0.78rem;
+  color: var(--green-soft);
+  margin-bottom: 0.5rem;
+}
+.card p { font-size: 0.95rem; color: var(--ink); }
+.project-card .links {
+  margin-top: 0.75rem;
+  font-family: system-ui, sans-serif;
+  font-size: 0.82rem;
+}
+.project-card .links a { margin-right: 1.1rem; }
+.note {
+  margin-top: 1.25rem;
+  padding: 1rem 1.2rem;
+  background: var(--cream-deep);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: var(--aubergine-soft);
+}
+.contact-block {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 0.75rem;
+  font-family: system-ui, sans-serif;
+  font-size: 0.95rem;
+}
+footer {
+  margin-top: 3.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+  font-family: system-ui, sans-serif;
+  font-size: 0.75rem;
+  color: var(--green-soft);
+  line-height: 1.55;
+}
+@media (max-width: 780px) {
+  .hero { grid-template-columns: 1fr; gap: 2rem; padding: 2.5rem 0 2.25rem; }
+  .monogram-panel { max-width: 220px; aspect-ratio: 1; }
+  .card-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .wrap { padding: 0 1.15rem 3rem; }
+  .hero-text h1 { font-size: 2.15rem; }
+  nav { gap: 0.9rem; }
+}
 </style>
 </head>
 <body>
-<header><nav class="wrap" aria-label="Main"><a class="brand" href="#top">AL.</a><div><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Connect</a></div></nav></header>
-<main class="wrap" id="top">
-<div class="hero"><div><p class="eyebrow">Atlanta, Georgia · Georgia Tech ’29</p><h1>Ashley <span>Lee.</span></h1><p class="intro">Business student, campus community builder, and digital creator.</p><p class="sub">Exploring how finance, technology, and thoughtful storytelling can make a meaningful impact on student communities and businesses.</p><div class="actions"><a class="btn" href="#projects">Explore my projects</a><a class="btn secondary" href="https://www.linkedin.com/in/ashley-lee-27091632b/">LinkedIn ↗</a></div></div><aside class="profile" aria-label="Ashley Lee profile"><div class="label">ASHLEY LEE</div><div class="monogram" aria-hidden="true">AL.</div><div class="bottom"><span>Business Administration<br>Finance</span><span>Class of 2029</span></div></aside></div>
-<section id="about"><h2>About me.</h2><p class="lede">I am a Georgia Tech student interested in the intersection of business, technology, and human connection. My work spans campus marketing, orientation, student organization leadership, and digital content creation.</p><div class="facts"><div class="fact"><span class="eyebrow">Education</span><strong>Georgia Tech</strong><span class="muted">Business Administration · Finance</span></div><div class="fact"><span class="eyebrow">Interests</span><strong>AI & strategy</strong><span class="muted">Finance, consulting and technology</span></div><div class="fact"><span class="eyebrow">Community</span><strong>Student leadership</strong><span class="muted">Events, partnerships and fundraising</span></div></div></section>
-<section id="experience"><h2>Experience & leadership.</h2><div class="work">
-<article class="role"><p class="org">Microsoft Copilot</p><h3>Social + Events Ambassador</h3><p>Introduced students to AI tools through campus presentations, events, and digital content.</p></article>
-<article class="role"><p class="org">Uber One</p><h3>Lead Ambassador</h3><p>Planned student-facing activations and community events while promoting student benefits.</p></article>
-<article class="role"><p class="org">Georgia Tech FASET</p><h3>Orientation Leader</h3><p>Helped new students navigate the transition to college and connect with campus resources.</p></article>
-<article class="role"><p class="org">Korean Undergraduate Student Association</p><h3>Sponsorship & Fundraising Leadership</h3><p>Build partnerships and support initiatives connecting the student organization with brands.</p></article>
-<article class="role"><p class="org">Vietnamese Student Association</p><h3>Fundraising Director</h3><p>Coordinate fundraising opportunities and campus event collaborations.</p></article>
-<article class="role"><p class="org">Digital media</p><h3>Content Creator</h3><p>Create social-first storytelling and work with brands across lifestyle, technology, and student life.</p></article>
-</div></section>
-<section id="projects"><h2>Projects.</h2><p class="muted" style="margin-bottom:22px">Early AI-assisted development projects focused on practical student needs.</p><div class="projects">
-<article class="project"><h3>Campus Event Manager</h3><p>Prototype dashboard for student organizations to plan budgets, sponsorships, fundraising and attendance.</p><a href="https://yebibie.github.io/campus-event-manager/">Try the live dashboard ↗</a><a style="margin-top:0;font-size:13px" href="https://github.com/yebibie/campus-event-manager">View source code</a></article>
-<article class="project"><h3>Grok Student Toolkit</h3><p>A beginner-friendly collection of AI prompts, workshop ideas, and responsible-use guidance for campus communities.</p><a href="https://github.com/yebibie/grok-student-toolkit">View project on GitHub ↗</a></article>
-<article class="project"><h3>Personal Portfolio</h3><p>A responsive portfolio built with HTML and CSS as an introduction to web development.</p><a href="https://github.com/yebibie/yebibie.github.io">View source ↗</a></article>
-</div></section>
-<section id="contact"><div class="contact"><div><h2>Let’s connect.</h2><p>Open to collaborations, student leadership opportunities, and conversations about business and technology.</p></div><a class="btn" href="https://www.linkedin.com/in/ashley-lee-27091632b/">Connect on LinkedIn ↗</a></div></section>
-<footer><span>© Ashley Lee</span><span><a href="https://github.com/yebibie">GitHub</a> · <a href="https://www.instagram.com/dldpqls.ashley/">Instagram</a></span></footer>
-</main></body></html>
+<div class="wrap">
+<header>
+  <a class="logo" href="#">Ashley Lee</a>
+  <nav aria-label="Primary">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-name">
+  <div class="hero-text">
+    <h1 id="hero-name">Ashley Lee</h1>
+    <p class="subtitle">Georgia Tech · Class of 2029 · Business Administration (Finance)</p>
+    <p>Campus ambassador, orientation leader, and student-organization fundraising lead exploring practical AI-assisted development for school and community projects.</p>
+    <a class="cta" href="#projects">View selected projects</a>
+  </div>
+  <div class="monogram-panel" aria-hidden="true">
+    <span>AL</span>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About</h2>
+  <p>I study Business Administration with a focus on Finance at Georgia Tech. My experience alongside coursework includes ambassador and orientation roles, sponsorship and fundraising leadership for cultural student organizations, and digital content creation. Recently I have been learning to build small web tools with AI pair-programming support, beginning with campus event budgeting.</p>
+</section>
+
+<section id="experience">
+  <h2>Selected Experience</h2>
+  <div class="card-grid">
+    <article class="card">
+      <h3>Microsoft Copilot Social + Events Ambassador</h3>
+      <p class="meta">Campus role</p>
+      <p>Hosted campus events and presentations introducing students to Microsoft Copilot.</p>
+    </article>
+    <article class="card">
+      <h3>Uber One Lead Ambassador</h3>
+      <p class="meta">Campus role</p>
+      <p>Organized student-focused activations and campus events for Uber One.</p>
+    </article>
+    <article class="card">
+      <h3>FASET Orientation Leader</h3>
+      <p class="meta">Georgia Tech orientation</p>
+      <p>Helped welcome and orient new students during FASET programs.</p>
+    </article>
+    <article class="card">
+      <h3>Sponsorship &amp; Fundraising Leadership</h3>
+      <p class="meta">Korean Undergraduate Student Association</p>
+      <p>Contributes to sponsorship and fundraising efforts for the organization.</p>
+    </article>
+    <article class="card">
+      <h3>Fundraising Director</h3>
+      <p class="meta">Vietnamese Student Association</p>
+      <p>Directs fundraising activity for the student association.</p>
+    </article>
+    <article class="card">
+      <h3>Digital Content Creator</h3>
+      <p class="meta">Independent</p>
+      <p>Creates digital content alongside campus and organizational work.</p>
+    </article>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="card-grid">
+    <article class="card project-card">
+      <h3>Campus Event Manager</h3>
+      <p>Single-page dashboard for tracking event budgets, spend, sponsorship, and fundraising. Includes financial-insight cards (net funds, ROI on actual spend, break-even per attendee, fundraising efficiency) developed with Grok assistance.</p>
+      <p class="links">
+        <a href="https://yebibie.github.io/campus-event-manager/">Live demo</a>
+        <a href="https://github.com/yebibie/campus-event-manager">Source</a>
+      </p>
+    </article>
+    <article class="card project-card">
+      <h3>Grok Student Toolkit</h3>
+      <p>Prompt-evaluation materials and workshop plan for students learning to work productively with AI tools.</p>
+      <p class="links">
+        <a href="https://github.com/yebibie/grok-student-toolkit">Repository</a>
+      </p>
+    </article>
+  </div>
+  <p class="note">These projects were built through an AI-assisted process using ChatGPT and Grok for structure, copy, formulas, and interface drafts. Ashley supplied the campus context and project goals; ChatGPT assisted with reviewing and integrating Grok-generated drafts into the published portfolio and repositories.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Open to conversations about campus events, student organizations, and practical AI use in school projects.</p>
+  <div class="contact-block">
+    <a href="https://www.linkedin.com/in/ashley-lee-27091632b/">LinkedIn</a>
+    <a href="https://github.com/yebibie">GitHub</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>Portfolio designed and written with AI assistance (ChatGPT and Grok). No external libraries, scripts, or tracking. Content reflects publicly shared campus roles and project links only.</p>
+</footer>
+</div>
+</body>
+</html>
